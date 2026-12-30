@@ -7,7 +7,11 @@
 
 Telefonun, bilgisayarın ve yapay zekân için araçlar yapıyoruz.
 
-**Kullanan, sahibidir.** Rengi, düzeni ve davranışı sen seçersin. Dilersen gece, dilersen gündüz.
+**Kullanan, sahibidir.** Rengi, düzeni ve davranışı sen seçersin.
+
+### Dilersen adaçayı, dilersen gece, dilersen hareketli.
+
+Sitede bu cümlenin sözcüklerine dokun, sayfa sana uysun.
 
 ### [Siteyi gez: dilersen.github.io](https://dilersen.github.io)
 
