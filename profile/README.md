@@ -1,69 +1,66 @@
-<h1>
+<a href="https://dilersen.github.io/">
 <picture>
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dilersen/.github/main/profile/dilersen-gunduz.svg">
-<img src="https://raw.githubusercontent.com/dilersen/.github/main/profile/dilersen-gece.svg" width="100%" alt="Dilersen. Dilersen yap, dilersen yaptır.">
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dilersen/.github/main/profile/kapak-gunduz.svg">
+<img src="https://raw.githubusercontent.com/dilersen/.github/main/profile/kapak-gece.svg" width="100%" alt="Dilersen. Programı kullanan, onun sahibidir. Noktalardan çizilmiş ahtapot Ahto, elinde sırayla bir indirme oku, bir nota ve bir mesaj balonu tutuyor.">
 </picture>
-</h1>
+</a>
 
-Telefonun ve bilgisayarın için uygulamalar, yapay zekân için skill ve MCP'ler yapıyoruz. **Kullanan, sahibidir:** rengi, düzeni ve davranışı sen seçersin.
+Dilersen telefon ve bilgisayar için program yapar. Nasıl çalışacağına, nasıl görüneceğine ve neyi saklayacağına kullanan karar verir.
 
-[**Siteyi gez**](https://dilersen.github.io) · [**MultiTool'u kur**](https://github.com/EyyupBabat/MultiTool#kurulum) · [**Destek**](https://dilersen.github.io/#destek)
-
-<br>
-
-## Uygulamalar
-
-<a href="https://dilersen.github.io"><img src="https://raw.githubusercontent.com/dilersen/.github/main/profile/kart/musicos.webp" width="100%" alt="MusicOS: şarkıların, canlı radyo ve podcast tek uygulamada. Android, Play Store'da yakında"></a>
-
-### [MusicOS](https://dilersen.github.io)
-
-Telefonundaki şarkılar, canlı radyo ve podcast tek yerde. Hesap istemez, 50 dilde çalışır.
-
-- **Rengi senin:** 17 hazır palet var, beğenmezsen kendininkini kurarsın.
-- **Sesi senin:** 10 bantlı ekolayzer var, kısık kayıtlar yüzde 300'e kadar yükselir.
-- **Düzeni senin:** Ana sayfadaki bölümleri sırala, istemediğini kapat.
+[**Siteyi gez**](https://dilersen.github.io/) · [**Program kur**](https://dilersen.github.io/ahto/projeler.html) · [**Dilek bırak**](https://dilersen.github.io/dilekleriniz.html)
 
 <br>
 
-<a href="https://github.com/EyyupBabat/MultiTool"><img src="https://raw.githubusercontent.com/dilersen/.github/main/profile/kart/multitool.webp" width="100%" alt="MultiTool: hızlı indirir, konuşmayı internete göndermeden yazıya döker. Linux; Windows ve macOS denemede"></a>
+## Bitti, buyur.
 
-### [MultiTool](https://github.com/EyyupBabat/MultiTool)
+<a href="https://dilersen.github.io/ahto/multitool.html"><img src="https://raw.githubusercontent.com/dilersen/.github/main/profile/pano/multitool.webp" width="100%" alt="MultiTool: Beklemeden iner. İndirmeler ekranı."></a>
 
-Dosyayı bölüp parçalarını aynı anda indirir. Ders ve toplantı kayıtlarını internete göndermeden yazıya döker.
+**MultiTool.** Dosyayı bölüp parçalarını aynı anda indirir, kapatıp açsan da kaldığı yerden sürer. Ses kaydını hiçbir yere göndermeden yazıya döker. Linux'ta kullanılıyor, Windows sürümü otomatik testlerde denendi.
 
-- **Kaldığı yerden sürer:** Programı kapatıp açsan da indirme baştan başlamaz.
-- **Yazıyı istediğin gibi al:** Metni düzenle; TXT, SRT, VTT ya da JSON olarak kaydet.
-
-<br>
-
-## Yapay zekâ için hazırladıklarımız
-
-Hepsi yapım aşamasında. Çıkan her parça bu sayfaya eklenecek.
-
-| | Ne işe yarar |
-| :-- | :-- |
-| **Skill'ler** | Bir işin baştan sona tarifi. Bir kez eklersin, yapay zekân her seferinde aynı düzende yapar. |
-| **MCP'ler** | Programlarına takılan fiş. Yapay zekân yalnızca konuşmaz, o programda işi de yapar. |
-| **2. beyin** | Notların, dosyaların ve fikirlerin tek yerde. Sorunca oradan bulup yanıtlar. |
-| **Otomasyon** | Her gün elle yaptığın işi bir kez kurarsın, sonra kendiliğinden yürür. |
-
-## Değişmeyen üç şey
-
-- **Çoğu ücretsiz.** Ücretli olanı baştan söyleriz.
-- **Hesap açmadan başlarsın.** Hesabı yalnızca ürün onsuz çalışamıyorsa isteriz.
-- **Reklam yerini bilir.** Etiketlidir, ekranı kaplamaz, ses çıkarmaz.
+[Yakından bak](https://dilersen.github.io/ahto/multitool.html) · [Hemen kur](https://dilersen.github.io/ahto/projeler.html#kur-multitool) · [Kaynak kodu](https://github.com/EyyupBabat/MultiTool)
 
 <br>
 
-<picture>
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dilersen/.github/main/profile/ahto-gunduz.svg">
-<img align="left" width="128" hspace="16" src="https://raw.githubusercontent.com/dilersen/.github/main/profile/ahto-gece.svg" alt="Ahto bekliyor, düşünüyor, seviniyor ve uyuyor">
-</picture>
+<a href="https://dilersen.github.io/ahto/olay-ani.html"><img src="https://raw.githubusercontent.com/dilersen/.github/main/profile/pano/olay-ani.webp" width="100%" alt="Olay Anı: Yayının en iyi anı. Düzenleme ekranı."></a>
 
-### Bu Ahto
+**Olay Anı.** Kick yayınında sohbetin patladığı anı bulur, dikey videoya hazırlar. Son sözü sen söylersin. Windows ve Linux. [Eyyüp Babat](https://github.com/EyyupBabat) ve [Cuma Kaya](https://github.com/cumakaya0000) birlikte yapıyor.
 
-Dilersen'in ahtapotu. Program ne yapıyorsa o da onu yapar: bekler, düşünür, sevinir, iş yoksa uyur.
+[Yakından bak](https://dilersen.github.io/ahto/olay-ani.html) · [Hemen kur](https://dilersen.github.io/ahto/projeler.html#kur-olay-ani) · [Kaynak kodu](https://github.com/EyyupBabat/OlayAni)
 
-<br clear="all">
+<br>
 
-Kurucu ve geliştirici: [**Eyyüp Babat**](https://github.com/EyyupBabat)
+## Sıradakiler yolda.
+
+Bu ikisi henüz inmiyor. Ne kadarının bittiği kendi sayfasında yazar.
+
+<a href="https://dilersen.github.io/musicos.html"><img src="https://raw.githubusercontent.com/dilersen/.github/main/profile/pano/musicos.webp" width="100%" alt="MusicOS: Şarkıların tek çatıda. Ana sayfa, çalar ve ses ayarı ekranları."></a>
+
+**MusicOS.** Şarkıların, canlı radyo ve podcast tek uygulamada. 18 hazır renk paleti var, beğenmezsen kendininkini kurarsın. Hesap açmazsın. Android.
+
+[Yakından bak](https://dilersen.github.io/musicos.html)
+
+<br>
+
+<a href="https://dilersen.github.io/kalsin.html"><img src="https://raw.githubusercontent.com/dilersen/.github/main/profile/pano/kalsin.webp" width="100%" alt="Kalsın: Silinse de kalır. Sohbet ve kaybolanlar ekranları."></a>
+
+**Kalsın.** Mesaj geldiği an telefonuna yazılır, karşı taraf silse de sende durur. İnternet izni yok, kayıtların telefondan çıkamaz. Android.
+
+[Yakından bak](https://dilersen.github.io/kalsin.html)
+
+<br>
+
+## Kanunumuz
+
+> **Kullanan, ürünün sahibidir.** Bizim seçtiğimiz yalnız başlangıçtır.
+>
+> **Gerekmeyen izni istemeyiz.** Hesabı yalnız program onsuz çalışamıyorsa isteriz.
+>
+> **Programlarımızın çoğu ücretsizdir.** Ücretli olanı baştan söyleriz.
+>
+> **Denemediğimize denendi demeyiz.** Programın yapamadığı da sayfasında durur.
+
+[Sekiz maddenin tamamı](https://dilersen.github.io/kanunumuz.html)
+
+<br>
+
+Dilersen'i [Eyyüp Babat](https://github.com/EyyupBabat) kurdu. Aklında bir program varsa [dilek bırak](https://dilersen.github.io/dilekleriniz.html), sıradaki o olabilir.
